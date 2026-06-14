@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>대학교 생활 정보 사이트</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- 아이콘 -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- 헤더 -->
+    <header>
+
+        <div class="logo">
+            <i class="fa-solid fa-graduation-cap"></i>
+            SCH Campus
+        </div>
+
+        <div class="menu">
+            <a href="#">홈</a>
+            <a href="#">공지사항</a>
+            <a href="#">강의정보</a>
+            <a href="#">시간표</a>
+            <a href="#">커뮤니티</a>
+        </div>
+
+        <div class="user-menu">
+            <a href="#">로그인</a>
+            <a href="#">회원가입</a>
+        </div>
+
+    </header>
+
+    <!-- 메인 배너 -->
+    <section class="banner">
+
+        <div class="banner-text">
+            <h1>대학교 생활을 더 편리하게</h1>
+            <p>강의정보 · 시간표 · 공지사항을 한눈에</p>
+
+            <button>바로가기</button>
+        </div>
+
+    </section>
+
+    <!-- 검색 -->
+    <section class="search-box">
+
+        <input type="text" placeholder="검색어를 입력하세요">
+        <button><i class="fa-solid fa-magnifying-glass"></i></button>
+
+    </section>
+
+    <!-- 메인 -->
+    <div class="container">
+
+        <!-- 메인 콘텐츠 -->
+        <main>
+
+            <!-- 카드 -->
+            <div class="card">
+
+                <h2>공지사항</h2>
+
+                <ul>
+                    <li>📢 웹프로그래밍 과제 제출 안내</li>
+                    <li>📢 중간고사 일정 공지</li>
+                    <li>📢 2026학년도 수강신청 안내</li>
+                </ul>
+
+            </div>
+
+            <div class="card">
+
+                <h2>인기 게시글</h2>
+
+                <ul>
+                    <li>🔥 학교 앞 맛집 추천</li>
+                    <li>🔥 컴퓨터공학 꿀강의 정리</li>
+                    <li>🔥 과제 빨리 끝내는 팁</li>
+                </ul>
+
+            </div>
+
+            <!-- 회원가입 -->
+            <div class="card">
+
+                <h2>회원가입</h2>
+
+                <form onsubmit="return checkForm()">
+
+                    <input type="text" id="userid" placeholder="아이디"><br>
+
+                    <input type="password" id="userpw" placeholder="비밀번호"><br>
+
+                    <input type="email" id="email" placeholder="이메일"><br>
+
+                    <div class="gender">
+                        <input type="radio" name="gender"> 남자
+                        <input type="radio" name="gender"> 여자
+                    </div>
+
+                    <input type="date"><br>
+
+                    <label>
+                        <input type="checkbox" id="agree">
+                        약관에 동의합니다.
+                    </label>
+
+                    <button type="submit">회원가입</button>
+
+                </form>
+
+            </div>
+
+        </main>
+
+        <!-- 사이드바 -->
+        <aside>
+
+            <!-- 로그인 -->
+            <div class="side-card">
+
+                <h3>로그인</h3>
+
+                <input type="text" placeholder="아이디">
+                <input type="password" placeholder="비밀번호">
+
+                <button>로그인</button>
+
+            </div>
+
+            <!-- 광고 -->
+            <div class="side-card">
+
+                <h3>광고</h3>
+
+                <img src="img/ad.jpg">
+                <img src="img/ad2.jpg">
+
+            </div>
+
+            <!-- 다크모드 -->
+            <div class="side-card">
+
+                <h3>설정</h3>
+
+                <button onclick="darkMode()">다크모드</button>
+
+            </div>
+
+        </aside>
+
+    </div>
+
+    <!-- 푸터 -->
+    <footer>
+
+        <p>© 2026 SCH Campus Web Project</p>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
